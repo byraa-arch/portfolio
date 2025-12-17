@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | DaddyBear</title>
+
+    <!-- Cartoony Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        width: 1200px;
+        margin: auto;
+        font-family: "Fredoka", sans-serif;
+        background-color: #f4f4f4;
+      }
+
+      h1 {
+        text-align: center;
+        font-size: 42px;
+        margin-top: 40px;
+      }
+
+      hr {
+        width: 150px;
+        margin: 10px auto 60px auto;
+        border: 2px solid rgb(211, 180, 77);
+      }
+
+      /* ---------- PROJECT CARD ---------- */
+      .project {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px;
+      }
+
+      .project-info {
+        height: 260px;
+        width: 500px;
+        background: linear-gradient(135deg, #f5deb3, #e6c68a);
+        border-top-left-radius: 25px;
+        border-bottom-left-radius: 25px;
+        padding: 30px;
+        box-shadow: 0 10px 0 #b8933f;
+      }
+
+      .project-info h2 {
+        font-size: 26px;
+        margin-bottom: 10px;
+      }
+
+      .project-info p {
+        color: #5a4a2f;
+        font-size: 16px;
+      }
+
+      .project-image {
+        height: 260px;
+        width: 500px;
+        border-top-right-radius: 25px;
+        border-bottom-right-radius: 25px;
+        background-size: cover;
+        background-position: center;
+        box-shadow: 0 10px 0 #333;
+      }
+
+      /* ---------- BUTTONS ---------- */
+      .project-btn {
+        margin-top: 20px;
+        height: 45px;
+        width: 140px;
+        border-radius: 18px;
+        border: 2px solid #c9a24d;
+        background: white;
+        font-family: "Fredoka", sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        box-shadow: 0 6px 0 #c9a24d;
+        transition: all 0.15s ease;
+      }
+
+      .project-btn:hover {
+        transform: translateY(-2px);
+      }
+
+      .project-btn:active {
+        transform: translateY(4px);
+        box-shadow: 0 2px 0 #c9a24d;
+      }
+
+      /* ---------- HOME BUTTON ---------- */
+      .home-btn {
+        display: flex;
+        justify-content: center;
+        margin: 80px 0;
+      }
+
+      .home-btn a {
+        text-decoration: none;
+      }
+
+      .home-btn button {
+        width: 260px;
+        height: 80px;
+        border-radius: 24px;
+        font-size: 28px;
+        font-family: "Fredoka", sans-serif;
+        font-weight: 600;
+        cursor: pointer;
+        background: linear-gradient(135deg, #f5deb3, #e6c68a);
+        border: 3px solid #c9a24d;
+        box-shadow: 0 10px 0 #b8933f;
+        transition: all 0.15s ease;
+      }
+
+      .home-btn button:hover {
+        transform: translateY(-3px);
+      }
+
+      .home-btn button:active {
+        transform: translateY(6px);
+        box-shadow: 0 3px 0 #b8933f;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="page2">
+      <h1>Projects</h1>
+      <hr />
+
+      <!-- PROJECT 1 -->
+      <div class="project">
+        <div class="project-info">
+          <h2>Grizzly Bear</h2>
+          <p>
+            Grizzly bears can range from 3 feet to 9 feet (1-2.8 m) in length
+            from head to tail. Males weigh 300-700 pounds (135-317 kg). On
+            average, females weigh 10% less than males.
+          </p>
+          <button class="project-btn">View Project</button>
+        </div>
+        <div
+          class="project-image"
+          style="
+            background-image: url(https://images.pexels.com/photos/35435/pexels-photo.jpg?cs=srgb&dl=pexels-rasmussvinding-35435.jpg&fm=jpg);
+          "
+        ></div>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="project">
+        <div class="project-info">
+          <h2>Panda</h2>
+          <p>
+            The giant panda, a black-and-white bear, has a body typical of
+            bears. It has black fur on its ears, eye patches, muzzle, legs, and
+            shoulders. The rest of the animal's coat is white.
+          </p>
+          <button class="project-btn">View Project</button>
+        </div>
+        <div
+          class="project-image"
+          style="
+            background-image: url(https://www.hdwallpapers.in/download/closeup_view_of_big_banda_4k_hd_panda-3840x2160.jpg);
+          "
+        ></div>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="project">
+        <div class="project-info">
+          <h2>Polar Bear</h2>
+          <p>
+            Polar bears have longer necks, narrower heads and smaller ears
+            compared to other bears. Their white or yellowish coat is made of
+            water repellant hair on top of a dense undercoat.
+          </p>
+          <button class="project-btn">View Project</button>
+        </div>
+        <div
+          class="project-image"
+          style="
+            background-image: url(https://t4.ftcdn.net/jpg/09/52/94/17/360_F_952941773_AEyWJf284iK49iCHmnoVSuh5JwHcGvEn.jpg);
+          "
+        ></div>
+      </div>
+
+      <!-- HOME -->
+      <div class="home-btn">
+        <a href="index.html">
+          <button>Home</button>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>
